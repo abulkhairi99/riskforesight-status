@@ -1,31 +1,81 @@
-# Change these first
-owner: upptime # Your GitHub organization or username, where this repository lives
-repo: upptime # The name of this repository
+owner: abulkhairi99
+repo: riskforesight-status
+user-agent: riskforesight-status
+
+skipDescriptionUpdate: true
+skipTopicsUpdate: true
 
 sites:
-  - name: Google
-    url: https://www.google.com
-  - name: Wikipedia
-    url: https://en.wikipedia.org
-  - name: Hacker News
-    url: https://news.ycombinator.com
-  - name: Secret Site
-    url: $SECRET_SITE
+  - name: Application
+    url: https://my.riskforesight.app/api/health
+    expectedStatusCodes:
+      - 200
+    maxResponseTime: 10000
+    icon: https://my.riskforesight.app/brand/icon-192.png
+  - name: Sign-In
+    url: https://my.riskforesight.app/login
+    expectedStatusCodes:
+      - 200
+    maxResponseTime: 10000
+    icon: https://my.riskforesight.app/brand/icon-192.png
+  - name: Monte Carlo Engine
+    url: https://my.riskforesight.app/api/health/worker
+    expectedStatusCodes:
+      - 200
+    maxResponseTime: 15000
+    icon: https://my.riskforesight.app/brand/icon-192.png
+  # Website is left out while riskforesight.app is parked (503 holding page).
+  # - name: Website
+  #   url: https://riskforesight.app
 
 status-website:
-  # Add your custom domain name, or remove the `cname` line if you don't have a domain
-  # Uncomment the `baseUrl` line if you don't have a custom domain and add your repo name there
-  cname: demo.upptime.js.org
-  # baseUrl: /your-repo-name
-  logoUrl: https://raw.githubusercontent.com/upptime/upptime.js.org/master/static/img/icon.svg
-  name: Upptime
-  introTitle: "**Upptime** is the open-source uptime monitor and status page, powered entirely by GitHub."
-  introMessage: This is a sample status page which uses **real-time** data from our [GitHub repository](https://github.com/upptime/upptime). No server required — just GitHub Actions, Issues, and Pages. [**Get your own for free**](https://github.com/upptime/upptime)
+  cname: status.riskforesight.app
+  name: RiskForesight Status
+  logoUrl: https://my.riskforesight.app/brand/logo.png
+  favicon: https://my.riskforesight.app/brand/icon-192.png
+  theme: light
+  introTitle: RiskForesight Service Status
+  introMessage: Live status of RiskForesight services, checked every five minutes. For help, email [support@riskforesight.app](mailto:support@riskforesight.app).
   navbar:
     - title: Status
       href: /
-    - title: GitHub
-      href: https://github.com/$OWNER/$REPO
+    - title: Website
+      href: https://riskforesight.app
+    - title: Support
+      href: mailto:support@riskforesight.app
+  customHeadHtml: >-
+    <style>
+    body{font-family:Inter,ui-sans-serif,system-ui,'Segoe UI',Roboto,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+    a{color:#2563eb}
+    </style>
 
-# Upptime also supports notifications, assigning issues, and more
-# See https://upptime.js.org/docs/configuration
+i18n:
+  locale: en-GB
+  allSystemsOperational: All Systems Operational
+  activeIncidentSummary: Opened at $DATE with $POSTS updates
+  incidentReport: "Incident #$NUMBER Report →"
+  incidentViewOnGitHub: View and Subscribe on GitHub
+  incidentCommentSummary: Posted at $DATE by $AUTHOR
+  incidentBack: ← Back to All Incidents
+  incidentOpenedAt: Opened At
+  incidentClosedAt: Closed At
+  pastIncidentsResolved: Resolved in $MINUTES minutes with $POSTS updates
+  overallUptime: "Overall Uptime: $UPTIME"
+  overallUptimeTitle: Overall Uptime
+  averageResponseTime: "Average Response Time: $TIMEms"
+  averageResponseTimeTitle: Average Response Time
+  sevelDayResponseTime: 7-Day Response Time
+  responseTimeMs: Response Time (ms)
+  footer: Powered by open-source [Upptime](https://upptime.js.org) · [riskforesight.app](https://riskforesight.app)
+  errorTitle: An Error Occurred
+  errorHome: Go to the Home Page
+  rateLimitExceededTitle: Rate Limit Exceeded
+  scheduledMaintenanceSummaryStarted: Started at $DATE for $DURATION minutes
+  scheduledMaintenanceSummaryStarts: Starts at $DATE for $DURATION minutes
+  startedAt: Started At
+  startsAt: Starts At
+  duration24H: 24 Hours
+  duration7D: 7 Days
+  duration30D: 30 Days
+  duration1Y: 1 Year
+  durationAll: All
