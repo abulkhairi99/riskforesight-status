@@ -4,19 +4,19 @@
     "url": "https://my.riskforesight.app/api/health",
     "icon": "https://my.riskforesight.app/brand/icon-192.png",
     "slug": "application",
-    "status": "down",
-    "uptime": "99.99%",
-    "uptimeDay": "99.91%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "99.99%",
-    "uptimeYear": "99.99%",
-    "time": 709,
-    "timeDay": 1977,
-    "timeWeek": 802,
-    "timeMonth": 709,
-    "timeYear": 709,
+    "status": "up",
+    "uptime": "99.97%",
+    "uptimeDay": "99.70%",
+    "uptimeWeek": "99.96%",
+    "uptimeMonth": "99.97%",
+    "uptimeYear": "99.97%",
+    "time": 744,
+    "timeDay": 1692,
+    "timeWeek": 838,
+    "timeMonth": 744,
+    "timeYear": 744,
     "dailyMinutesDown": {
-      "2026-12-08": 1
+      "2026-12-08": 4
     }
   },
   {
