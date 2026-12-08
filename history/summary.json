@@ -4,18 +4,20 @@
     "url": "https://my.riskforesight.app/api/health",
     "icon": "https://my.riskforesight.app/brand/icon-192.png",
     "slug": "application",
-    "status": "up",
-    "uptime": "100.00%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
-    "time": 448,
-    "timeDay": 632,
-    "timeWeek": 425,
-    "timeMonth": 448,
-    "timeYear": 448,
-    "dailyMinutesDown": {}
+    "status": "down",
+    "uptime": "99.99%",
+    "uptimeDay": "99.91%",
+    "uptimeWeek": "99.99%",
+    "uptimeMonth": "99.99%",
+    "uptimeYear": "99.99%",
+    "time": 709,
+    "timeDay": 1977,
+    "timeWeek": 802,
+    "timeMonth": 709,
+    "timeYear": 709,
+    "dailyMinutesDown": {
+      "2026-12-08": 1
+    }
   },
   {
     "name": "Sign-In",
@@ -30,7 +32,7 @@
     "uptimeYear": "100.00%",
     "time": 260,
     "timeDay": 264,
-    "timeWeek": 251,
+    "timeWeek": 256,
     "timeMonth": 260,
     "timeYear": 260,
     "dailyMinutesDown": {}
@@ -48,7 +50,7 @@
     "uptimeYear": "100.00%",
     "time": 351,
     "timeDay": 362,
-    "timeWeek": 344,
+    "timeWeek": 349,
     "timeMonth": 351,
     "timeYear": 351,
     "dailyMinutesDown": {}
