@@ -1,7 +1,7 @@
 url: https://my.riskforesight.app/api/health/worker
-status: up
-code: 200
-responseTime: 589
-lastUpdated: 2026-12-24T23:02:35.041Z
+status: down
+code: 0
+responseTime: 0
+lastUpdated: 2026-12-25T18:35:17.287Z
 startTime: 2026-11-29T03:59:06.207Z
 generator: Upptime <https://github.com/upptime/upptime>
